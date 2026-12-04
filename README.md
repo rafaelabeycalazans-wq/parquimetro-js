@@ -1,5 +1,10 @@
 
 # 🌌 Parquímetro Digital — Cosmic Edition
+## 🌐 Demonstração online
+
+Acesse e teste a aplicação diretamente pelo navegador:
+
+[🚀 Testar o Parquímetro Digital](https://rafaelabeycalazans-wq.github.io/parquimetro-js/)
 
 ## 📌 Sobre o projeto
 
